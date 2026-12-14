@@ -21,6 +21,7 @@ I enjoy building **AI-powered applications**, **backend systems**, and **voice-f
 # 🚀 Currently Building
 
 - 🤖 AI-powered applications using LLMs
+- 💰 [Revenue Recovery Brain](https://github.com/bharathjilkapalli-rgb/revenue-recovery-brain) — autonomous multi-agent payment recovery
 - 🎙 Voice-first multilingual assistants
 - 📚 Advanced Data Structures & Algorithms
 - ⚙️ Backend systems using Node.js & REST APIs
@@ -73,6 +74,28 @@ Completed Cybersecurity Job Simulation covering threat analysis and incident res
 ---
 
 # 🚀 Featured Projects
+
+## 💰 Revenue Recovery Brain
+
+[![CI](https://github.com/bharathjilkapalli-rgb/revenue-recovery-brain/actions/workflows/ci.yml/badge.svg)](https://github.com/bharathjilkapalli-rgb/revenue-recovery-brain/actions/workflows/ci.yml)
+![Tests](https://img.shields.io/badge/tests-109%20passing-brightgreen)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/bharathjilkapalli-rgb/revenue-recovery-brain/blob/main/LICENSE)
+
+Autonomous multi-agent AI system that turns failed payments into intelligent recovery opportunities — a Razorpay Buildathon project.
+
+**Tech Used**
+
+- Next.js 16
+- TypeScript
+- Drizzle ORM
+- SQLite / Turso
+- Docker
+
+Specialized agents diagnose, predict and execute payment recovery behind policy guardrails, with idempotent HMAC webhook ingestion, multi-tenant auth (RBAC), rate limiting, and a fully green CI pipeline (109 tests). Runs on Vercel + Turso or as a production Docker container.
+
+[View on GitHub →](https://github.com/bharathjilkapalli-rgb/revenue-recovery-brain)
+
+---
 
 ## 🏛 Civic Issue Reporting Platform
 
@@ -160,6 +183,7 @@ Designed for multilingual voice interaction with low-bandwidth accessibility.
 │
 2026
 │
+├── Revenue Recovery Brain (Razorpay Buildathon)
 ├── JanSaathi AI
 ├── Student Tribe AI Annotation Intern
 ├── AWS for Bharat Hackathon Pre-Finalist
