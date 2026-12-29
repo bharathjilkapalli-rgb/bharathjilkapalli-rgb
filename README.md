@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Bharath%20Teja%20Jilkapalli&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20Software%20Engineering%20%7C%20Agentic%20AI&descAlignY=60&descSize=17" width="100%" alt="Profile header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Bharath%20Teja%20Jilkapally&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20Software%20Engineering%20%7C%20Agentic%20AI&descAlignY=60&descSize=17" width="100%" alt="Profile header"/>
 
 <a href="https://git.io/typing-svg">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2563EB&center=true&vCenter=true&width=650&lines=Building+AI-powered+applications;Exploring+LLMs+and+Agentic+AI;Turning+ideas+into+real-world+solutions;Learning+and+building+every+day" alt="Typing SVG"/>
