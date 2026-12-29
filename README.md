@@ -83,14 +83,22 @@ An AI-powered learning platform designed to make studying more interactive and p
 <a href="https://github.com/bharathjilkapalli-rgb/revenue-recovery-brain">
 <img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Revenue Recovery Brain"/>
 </a>
+<a href="https://revenue-recovery-brain.vercel.app">
+<img src="https://img.shields.io/badge/Live_Demo-4ade80?style=for-the-badge" alt="Live Demo"/>
+</a>
+<a href="https://github.com/bharathjilkapalli-rgb/revenue-recovery-brain/actions/workflows/ci.yml">
+<img src="https://img.shields.io/github/actions/workflow/status/bharathjilkapalli-rgb/revenue-recovery-brain/ci.yml?style=for-the-badge" alt="CI"/>
+</a>
 
 A multi-agent AI system developed for the Razorpay Buildathon to analyze failed payment transactions and recommend suitable recovery strategies.
 
 - 💳 Investigates failed payment transactions.
 - 🤖 Classifies payment failure reasons.
 - 🎯 Recommends recovery strategies.
+- 🧠 Scores recovery probability with an in-repo trained model (hold-out AUC 0.83 vs 0.75 for hand-tuned rules).
 - 🔐 Integrates secure webhook verification.
 - ⚙️ Supports retry mechanisms with human-approval safeguards.
+- ✅ 129 tests, green CI, deployed on Vercel + Turso.
 
 **Focus Areas:** Multi-Agent AI, Backend Engineering, Razorpay API Integration, Secure Webhooks.
 
